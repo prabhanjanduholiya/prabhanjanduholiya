@@ -1,0 +1,168 @@
+<!--
+  GitHub Profile README
+  Create a repo named exactly "prabhanjanduholiya" (github.com/prabhanjanduholiya/prabhanjanduholiya),
+  add this file as README.md at its root, and it will render on your profile page.
+-->
+
+<h1 align="center">Hi 👋, I'm Prabhanjan Duholiya</h1>
+<h3 align="center">Software Architect | Technology Consultant | Cloud & AI Engineering</h3>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=prabhanjanduholiya&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile views" />
+  <a href="https://www.linkedin.com/in/prabhanjan-duholiya/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=flat&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:duholiya@outlook.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=flat&logo=gmail&logoColor=white" /></a>
+</p>
+
+---
+
+### 🧭 About Me
+
+I'm a software architect and technology consultant with **16+ years** of industry experience designing and delivering enterprise-grade systems on **Microsoft**, **Azure**, and **AWS** platforms. I partner with organizations to modernize legacy estates, architect cloud-native solutions, and embed AI-assisted engineering practices into day-to-day delivery.
+
+Over the years I've led technical strategy for clients across the **USA** and **Europe**, working across **Time & Material**, **Fixed Budget**, and hybrid engagement models. Alongside hands-on architecture and development, I manage engineering teams, run Agile delivery, and act as the technical bridge between business stakeholders and engineering execution.
+
+I'm fluent in English (spoken and written) and comfortable operating in distributed, cross-timezone teams.
+
+**What I bring to an engagement:**
+- End-to-end ownership — from architecture and design through delivery and operational handover
+- A pragmatic, cost-aware approach to cloud migrations and modernization
+- Hands-on technical leadership, not just advisory — I review code, pair with teams, and unblock delivery
+- Fluency with modern AI-assisted engineering workflows to improve delivery speed without sacrificing quality
+
+---
+
+### 🎯 Roles & Responsibilities
+
+**Typical roles held:**
+- Solution Architect
+- Software Consultant
+- Technical/Engineering Lead
+- AI Engineering Architect
+
+**Core responsibilities:**
+- Owning end-to-end solution architecture — from requirements and design through implementation and go-live
+- Leading cloud migration and modernization initiatives, including assessment, planning, and phased execution
+- Defining technical standards, design principles, and architectural governance (ADRs, design reviews)
+- Leading and mentoring engineering teams; conducting code reviews and technical pairing
+- Driving Agile ceremonies — sprint planning, backlog grooming, estimation, and stakeholder reporting
+- Acting as the primary technical point of contact for client stakeholders across engagements
+- Owning observability and monitoring strategy — defining SLOs/SLAs, dashboards, and alerting
+- Evaluating and introducing AI-assisted engineering tooling (Claude, GitHub Copilot) into team workflows
+- Managing cost estimation, effort modeling, and budget governance across Fixed Budget and T&M engagements
+
+---
+
+### 🏛️ Software Architecture
+
+- **Architectural styles:** Microservices, Event-Driven Architecture, Clean/Hexagonal Architecture, Modular Monoliths, Serverless
+- **Design principles:** SOLID, DRY/KISS/YAGNI, Domain-Driven Design (DDD), CQRS, Event Sourcing
+- **Design patterns:** Gang of Four patterns, Saga, Circuit Breaker, Strangler Fig (for legacy modernization), Outbox/Inbox messaging
+- **API & integration:** REST, gRPC, GraphQL, Message Queues (Service Bus, SQS, Kafka), API Gateways
+- **Quality attributes:** Scalability, resilience, security-by-design, maintainability, and cost-to-serve as first-class architectural concerns
+- **Documentation & governance:** C4 model, ADRs (Architecture Decision Records), solution/technical design reviews
+
+<p>
+  <img src="https://img.shields.io/badge/C%23-239120?style=flat&logo=csharp&logoColor=white" />
+  <img src="https://img.shields.io/badge/.NET-512BD4?style=flat&logo=dotnet&logoColor=white" />
+</p>
+
+---
+
+### ☁️ Cloud Exposure
+
+- **Microsoft Azure:** App Services, Azure Functions, AKS, Azure SQL/Cosmos DB, Service Bus, API Management, Azure DevOps, Logic Apps, Azure AD/Entra ID
+- **AWS:** EC2, Lambda, EKS, RDS/DynamoDB, SQS/SNS, API Gateway, IAM, CloudFormation
+- **Infrastructure as Code:** Terraform, ARM/Bicep, CloudFormation
+- **Containers & orchestration:** Docker, Kubernetes, Helm
+- **CI/CD:** Azure DevOps Pipelines, GitHub Actions, Jenkins
+- **Cloud migrations:** Lift-and-shift, re-platforming, and full re-architecture strategies; assessment, cost modeling, and phased cutover planning
+- **Observability & monitoring:** Application Insights, Azure Monitor, Grafana, Prometheus, Datadog — building dashboards, alerting, and SLO/SLA-driven monitoring strategies
+
+<p>
+  <img src="https://img.shields.io/badge/Azure-0078D4?style=flat&logo=microsoftazure&logoColor=white" />
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonaws&logoColor=white" />
+  <img src="https://img.shields.io/badge/Terraform-7B42BC?style=flat&logo=terraform&logoColor=white" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white" />
+  <img src="https://img.shields.io/badge/Grafana-F46800?style=flat&logo=grafana&logoColor=white" />
+  <img src="https://img.shields.io/badge/Prometheus-E6522C?style=flat&logo=prometheus&logoColor=white" />
+</p>
+
+---
+
+### 🤖 AI Engineering
+
+- **AI-assisted development:** Claude (Claude Code), GitHub Copilot — embedding AI pair-programming into day-to-day engineering workflows
+- **Agentic & tool-use workflows:** Designing agent-based automation for code review, documentation, infrastructure tasks, and developer productivity tooling
+- **Prompt & context engineering:** Structuring prompts, memory, and tool access for reliable, repeatable AI-assisted outcomes
+- **Applied use cases:** Code generation & review automation, legacy code comprehension/migration assistance, architecture documentation, CI/CD and DevOps task automation
+- **AI adoption strategy:** Helping engineering teams responsibly adopt AI tooling — guardrails, review practices, and measuring productivity impact
+
+<p>
+  <img src="https://img.shields.io/badge/Claude-D97757?style=flat&logo=anthropic&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub%20Copilot-000000?style=flat&logo=githubcopilot&logoColor=white" />
+</p>
+
+---
+
+### 👥 Leadership & Delivery
+
+<p>
+  <img src="https://img.shields.io/badge/Agile-0052CC?style=flat&logo=jira&logoColor=white" />
+  <img src="https://img.shields.io/badge/Team%20Management-success?style=flat" />
+</p>
+
+- Technical team leadership and mentoring across distributed/cross-timezone teams
+- Agile delivery (Scrum/Kanban) — sprint planning, estimation, and stakeholder reporting
+- Client-facing technical ownership from discovery through delivery and handover
+
+---
+
+### 💼 Engagement & Cost Models
+
+- **Fixed Budget / Fixed Price:** Scoped delivery with defined milestones, deliverables, and timelines
+- **Time & Material (T&M):** Flexible, iterative delivery billed against actual effort
+- **Hybrid models:** Fixed-scope phases (discovery, architecture) combined with T&M execution phases
+- Experienced in **cost estimation, effort modeling, and budget governance** for mid-to-large scale engagements
+- Comfortable working directly with stakeholders on **SOW definition, scope management, and change control**
+
+---
+
+### 🌐 Languages & Regions
+
+**Languages**
+<p>
+  <img src="https://img.shields.io/badge/English-Fluent%20(Spoken%20%26%20Written)-003893?style=flat" />
+</p>
+
+**Regions of Engagement**
+<p>
+  <img src="https://img.shields.io/badge/Region-USA-00205B?style=flat" />
+  <img src="https://img.shields.io/badge/Region-Europe-FFD700?style=flat" />
+</p>
+
+- Delivered engagements for clients across the **USA** and **Europe**
+- Comfortable operating across time zones with distributed, multicultural teams
+
+---
+
+### 📈 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=prabhanjanduholiya&show_icons=true&theme=default&count_private=true" alt="GitHub Stats" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=prabhanjanduholiya&layout=compact&theme=default" alt="Top Languages" height="165"/>
+</p>
+
+---
+
+### 📫 Let's Connect
+
+<p>
+  <a href="https://www.linkedin.com/in/prabhanjan-duholiya/">LinkedIn</a> ·
+  <a href="mailto:duholiya@outlook.com">Email</a>
+</p>
+
+<!--
+  Before publishing: review/trim tech badges to match your actual stack,
+  and optionally remove the GitHub Stats section if you'd rather not expose private repo counts.
+-->
