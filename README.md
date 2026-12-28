@@ -141,15 +141,17 @@ I'm fluent in English (spoken and written) and comfortable operating in distribu
 **Languages**
 <p>
   <img src="https://img.shields.io/badge/English-Fluent%20(Spoken%20%26%20Written)-003893?style=flat" />
+  <img src="https://img.shields.io/badge/Hindi-Fluent%20(Spoken%20%26%20Written)-FF9933?style=flat" />
 </p>
 
 **Regions of Engagement**
 <p>
   <img src="https://img.shields.io/badge/Region-USA-00205B?style=flat" />
   <img src="https://img.shields.io/badge/Region-Europe-FFD700?style=flat" />
+  <img src="https://img.shields.io/badge/Region-India-FF9933?style=flat" />
 </p>
 
-- Delivered engagements for clients across the **USA** and **Europe**
+- Delivered engagements for clients across the **USA**, **Europe**, and **India**
 - Comfortable operating across time zones with distributed, multicultural teams
 
 ---
