@@ -9,7 +9,6 @@
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=prabhanjanduholiya&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile views" />
-  <a href="https://www.linkedin.com/in/prabhanjan-duholiya/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=flat&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:duholiya@outlook.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=flat&logo=gmail&logoColor=white" /></a>
 </p>
 
@@ -54,12 +53,16 @@ I'm fluent in English (spoken and written) and comfortable operating in distribu
 
 ### 🏛️ Software Architecture
 
-- **Architectural styles:** Microservices, Event-Driven Architecture, Clean/Hexagonal Architecture, Modular Monoliths, Serverless
-- **Design principles:** SOLID, DRY/KISS/YAGNI, Domain-Driven Design (DDD), CQRS, Event Sourcing
-- **Design patterns:** Gang of Four patterns, Saga, Circuit Breaker, Strangler Fig (for legacy modernization), Outbox/Inbox messaging
-- **API & integration:** REST, gRPC, GraphQL, Message Queues (Service Bus, SQS, Kafka), API Gateways
-- **Quality attributes:** Scalability, resilience, security-by-design, maintainability, and cost-to-serve as first-class architectural concerns
-- **Documentation & governance:** C4 model, ADRs (Architecture Decision Records), solution/technical design reviews
+- **Architectural styles:** Microservices, Event-Driven Architecture, Clean/Hexagonal Architecture, Modular Monoliths, Serverless, Multi-tenant SaaS architectures
+- **Design principles:** SOLID, DRY/KISS/YAGNI, Domain-Driven Design (DDD) — strategic & tactical patterns, CQRS, Event Sourcing
+- **Design patterns:** Gang of Four patterns, Saga, Circuit Breaker, Strangler Fig (legacy modernization), Outbox/Inbox messaging, Anti-Corruption Layer
+- **Integration & APIs:** REST, gRPC, GraphQL, Message Queues/Brokers (Service Bus, SQS, Kafka, RabbitMQ), API Gateways, Enterprise Integration Patterns (EIP)
+- **Security architecture:** OAuth2/OIDC, Zero Trust principles, mTLS, secrets management, threat modeling (STRIDE)
+- **Data architecture:** Polyglot persistence, CQRS read/write stores, data partitioning/sharding strategies, caching strategies (CDN, distributed cache)
+- **Quality attributes (NFRs):** Scalability, resilience/fault-tolerance, performance, security-by-design, maintainability, and cost-to-serve as first-class architectural concerns
+- **Legacy modernization:** Brownfield-to-greenfield transitions, strangler-fig rollouts, phased decomposition of monoliths
+- **Documentation & governance:** C4 model, ADRs (Architecture Decision Records), technology radar, solution/technical design reviews, NFR workshops
+- **Client value:** I translate business goals into architecture that's buildable on your timeline and budget — not architecture for its own sake
 
 <p>
   <img src="https://img.shields.io/badge/C%23-239120?style=flat&logo=csharp&logoColor=white" />
@@ -70,13 +73,18 @@ I'm fluent in English (spoken and written) and comfortable operating in distribu
 
 ### ☁️ Cloud Exposure
 
-- **Microsoft Azure:** App Services, Azure Functions, AKS, Azure SQL/Cosmos DB, Service Bus, API Management, Azure DevOps, Logic Apps, Azure AD/Entra ID
-- **AWS:** EC2, Lambda, EKS, RDS/DynamoDB, SQS/SNS, API Gateway, IAM, CloudFormation
-- **Infrastructure as Code:** Terraform, ARM/Bicep, CloudFormation
-- **Containers & orchestration:** Docker, Kubernetes, Helm
-- **CI/CD:** Azure DevOps Pipelines, GitHub Actions, Jenkins
-- **Cloud migrations:** Lift-and-shift, re-platforming, and full re-architecture strategies; assessment, cost modeling, and phased cutover planning
+- **Microsoft Azure:** App Services, Azure Functions, AKS, Azure SQL/Cosmos DB, Service Bus, API Management, Azure DevOps, Logic Apps, Azure AD/Entra ID, Azure Landing Zones
+- **AWS:** EC2, Lambda, EKS, RDS/DynamoDB, SQS/SNS, API Gateway, IAM, CloudFormation, AWS Landing Zone/Control Tower
+- **Infrastructure as Code:** Terraform, ARM/Bicep, CloudFormation, Pulumi
+- **Containers & orchestration:** Docker, Kubernetes, Helm, service mesh (Istio/Linkerd)
+- **Networking & landing zones:** VNet/VPC design, hub-spoke topologies, ExpressRoute/Direct Connect, VPN gateways, private endpoints, network security groups
+- **CI/CD & DevOps:** Azure DevOps Pipelines, GitHub Actions, Jenkins, GitOps workflows (ArgoCD/Flux)
+- **Cloud migrations:** Lift-and-shift, re-platforming, and full re-architecture (the "6 Rs"); assessment, dependency mapping, cost modeling, and phased cutover planning with minimal downtime
+- **FinOps & cost optimization:** Reserved instances/savings plans, right-sizing, auto-scaling policies, cost-allocation tagging, showback/chargeback models
+- **Resilience & compliance:** Multi-region DR/BCP design, backup strategies, and architecture aligned to ISO 27001, SOC 2, and GDPR requirements
+- **Data platforms:** Azure Synapse, Databricks, AWS Redshift — analytics and data pipeline architecture on cloud
 - **Observability & monitoring:** Application Insights, Azure Monitor, Grafana, Prometheus, Datadog — building dashboards, alerting, and SLO/SLA-driven monitoring strategies
+- **Client value:** I've led migrations where cost control and zero-downtime cutover mattered as much as the destination architecture
 
 <p>
   <img src="https://img.shields.io/badge/Azure-0078D4?style=flat&logo=microsoftazure&logoColor=white" />
@@ -158,7 +166,6 @@ I'm fluent in English (spoken and written) and comfortable operating in distribu
 ### 📫 Let's Connect
 
 <p>
-  <a href="https://www.linkedin.com/in/prabhanjan-duholiya/">LinkedIn</a> ·
   <a href="mailto:duholiya@outlook.com">Email</a>
 </p>
 
