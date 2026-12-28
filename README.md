@@ -4,7 +4,7 @@
   add this file as README.md at its root, and it will render on your profile page.
 -->
 
-<h1 align="center">Hi 👋, I'm Prabhanjan Duholiya</h1>
+<h1 align="center">Hi 👋, I'm Prabhanjan</h1>
 <h3 align="center">Software Architect | Technology Consultant | Cloud & AI Engineering</h3>
 
 <p align="center">
