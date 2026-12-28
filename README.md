@@ -156,15 +156,6 @@ I'm fluent in English (spoken and written) and comfortable operating in distribu
 
 ---
 
-### 📈 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=prabhanjanduholiya&show_icons=true&theme=default&count_private=true" alt="GitHub Stats" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=prabhanjanduholiya&layout=compact&theme=default" alt="Top Languages" height="165"/>
-</p>
-
----
-
 ### 📫 Let's Connect
 
 <p>
